@@ -20,7 +20,10 @@ caret after the session title, then **Edit cloud environment**, then **Setup scr
 Network access: the default package managers plus `www.klayout.org`; for sky130A and gf180mcuD also the hosts that
 ciel downloads from (`fossi-foundation.github.io`, and the host of the tarballs it lists; the log shows
 `PDK_FAILED` if one is blocked). Environment variables: `PDK_ROOT=/foss/pdks` and `PDK=<PDK>`; gf180mcuD also
-`GF_PDK_OPTION=D` and `STD_CELL_LIBRARY=gf180mcu_fd_sc_mcu7t5v0`. In a session, `source .designinit` of a Chipalooza
+`GF_PDK_OPTION=D`, `STD_CELL_LIBRARY=gf180mcu_as_sc_mcu7t3v3` (the Avalon 3.3 V cells the Chipalooza #3 harness
+uses; IIC-OSIC-TOOLS sets `gf180mcu_fd_sc_mcu7t5v0`), `TMPDIR=/var/tmp` and `USER=root`. `USER` is an environment
+setting, not set by the setup script: without it the PDK's KLayout-API PCell library fails to load with
+`KeyError 'USER'` (`draw_efuse.py:18`; with it, 31 PCells register). In a session, `source .designinit` of a Chipalooza
 project sets the rest.
 
 The script logs each step with its time in `/foss/setup.log` (`APT_OK`, `PIP_OK`, `TOOLS_OK`, `PDK_OK`, `OSDI_OK`
@@ -36,6 +39,33 @@ ihp-sg13cmos5l there are two counts, both expected to be 1:
   `sg13cmos5l_io` consists of real files.
 
 For sky130A and gf180mcuD the count is over the whole PDK (`find -L`) and expected to be 0.
+
+## Notes for the gf180mcuD environment
+
+**Network hosts**, as configured in the owner's environment on 2026-11-26 (read from the environment settings; the
+container cannot list them): `www.klayout.org`, `github.com`, `api.github.com`, `fossi-foundation.github.io`,
+`release-assets.githubusercontent.com`, `objects.githubusercontent.com`, `gitea.osmocom.org`, `evampire.readthedocs.io`,
+`en.wikipedia.org`, and `gf180mcu-pdk.readthedocs.io` (the foundry design manual and the I/O library datasheet). Added
+later for an ESD literature search: `www.esda.org`, `esdindustrycouncil.org`, `www.jedec.org`, `ieeexplore.ieee.org`.
+The first two serve pages and PDFs to plain `curl`; `www.jedec.org` answers 403 and `ieeexplore.ieee.org` answers 202
+with an empty body, so allowing those two did not make them readable. `raw.githubusercontent.com` was reachable without
+being listed. The GitHub web pages of repositories outside the session answered 403 to `curl`.
+
+**Documents that are not in the PDK:** the design manual (`google/gf180mcu-pdk`, folder `docs/`) and the pad library
+datasheet (`RTimothyEdwards/gf180mcu_ocd_io`, folder `docs/`). Public GitHub repositories can be cloned anonymously
+from a cloud session without attaching them. The setup script does not fetch them.
+
+**`run_lvs.py`** of the PDK needs `docopt`; the setup script installs `docopt-ng` (module `docopt`; the PyPI package
+`docopt` does not build under Python 3.13). **`gdsfill`** (dummy metal fill, called by the GF180 project template's
+`gds-fill` targets) is not installed by default: IIC-OSIC-TOOLS builds it with `cargo install gdsfill@0.1.11`, which took
+65 s here and would endanger the five-minute limit. Set the environment variable `GDSFILL=1` to have the script build it
+(background, into `/usr/local/bin`; `GDSFILL_OK` in the log). **Tools and references:** `tools/session-facts.sh` prints
+what a session has; `tools/pdk-inspect/` (GDS and Magic inspection); `reference/gf180mcuD/` (process facts, where the
+rules are, the pad library, the KLayout flow; each page states the commits it was read from).
+
+**The gdsfactory-based PCell library does not load** (`No module named 'gdsfactory'`). This is intended
+(`parts/pdk-gf180mcuD.sh`, "not ported"); the message does not mean a broken install. The KLayout-API PCell library
+loads once `USER` is set (see "Use").
 
 ## Which script when
 
@@ -83,8 +113,8 @@ pushed.
 | tool | version |
 |---|---|
 | xschem | `d76e6cc7` (3.4.8RC) |
-| magic | 8.3.685 |
-| netgen | 1.5.324 |
+| magic | 8.3.685 (gf180mcuD: 8.3.706, built from source by `parts/pdk-gf180mcuD.sh`) |
+| netgen | 1.5.324 (gf180mcuD: 1.5.332, likewise) |
 | ngspice | ngspice-47 (`--enable-osdi --enable-xspice --enable-klu --enable-openmp`) |
 | OpenVAF | `dd05b5e2` (`mb-experimental`, `openvaf-r`) |
 | `sak-*` scripts | IIC-OSIC-TOOLS tag 2026.10 |

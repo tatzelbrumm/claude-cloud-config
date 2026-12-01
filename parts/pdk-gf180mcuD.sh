@@ -108,8 +108,32 @@ yosys_wasm() {
   echo "YOSYS_VERSION $(yosys -V)"
 }
 
+# docopt for the PDK's KLayout LVS driver (libs.tech/klayout/tech/lvs/run_lvs.py imports it). The PyPI package `docopt`
+# fails to build a wheel under Python 3.13; the maintained fork `docopt-ng` provides the same module. Tested 2026-12-01:
+# `run_lvs.py --help` works after this.
+docopt_ng() {
+  pip install -q --break-system-packages docopt-ng || { echo "DOCOPT_FAILED pip"; return 1; }
+  ok DOCOPT
+}
+
+# gdsfill (dummy metal fill; the GF180 project template's `gds-fill` targets call it). IIC-OSIC-TOOLS 2026.10 installs
+# the Rust implementation with `cargo install gdsfill@0.1.11` (install_eda.sh; the Python package of the same name is
+# no longer used). Measured 2026-12-01: 65 s with 4 CPUs including crate downloads from crates.io, which is too much to
+# add to the default script (the environment is cached only if the script ends in about five minutes). So it is off by
+# default: set the environment variable GDSFILL=1 to build it into /usr/local/bin in the background.
+gdsfill_build() {
+  [ "${GDSFILL:-0}" = 1 ] || return 0
+  command -v cargo > /dev/null || { echo "GDSFILL_FAILED no cargo"; return 1; }
+  CARGO_HOME=/var/tmp/cargo cargo install gdsfill@${GDSFILL_VERSION:-0.1.11} --root /usr/local -q \
+    || { echo "GDSFILL_FAILED cargo install"; return 1; }
+  rm -rf /var/tmp/cargo
+  ok GDSFILL
+}
+
 pdk_post() {
   ( yosys_wasm ) &
+  ( docopt_ng ) &
+  ( gdsfill_build ) &
   src_apt || echo "SRC_APT_FAILED"
   src_build magic $MAGIC_TAG 8.3.685
   src_build netgen $NETGEN_TAG 1.5.324
