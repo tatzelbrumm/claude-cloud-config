@@ -1,0 +1,38 @@
+== setup log (tail) ==
+    from . import _backend_tk
+  File "/usr/local/lib/python3.12/dist-packages/matplotlib/backends/_backend_tk.py", line 9, in <module>
+    import tkinter as tk
+ModuleNotFoundError: No module named 'tkinter'
+SETUP_DONE gf180mcuD 217s
+== setup markers ==
+MAGIC_FAILED build (8.3.685 kept; logs /tmp/magic-*.log)
+NETGEN_FAILED build (1.5.324 kept; logs /tmp/netgen-*.log)
+PDK_DANGLING_LINKS gf180mcuD 0 (expected 0)
+PDK_OK 73s
+PIP_OK 21s
+SETUP_DONE gf180mcuD 217s
+SRC_APT_FAILED
+TOOLS_OK 5s
+YOSYS_OK 191s
+YOSYS_VERSION Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+== PDK ==
+PDK=gf180mcuD PDK_ROOT=/foss/pdks STD_CELL_LIBRARY=gf180mcu_as_sc_mcu7t3v3 USER=<unset> TMPDIR=/var/tmp
+/foss/pdks/ciel/gf180mcu/versions/e7a6777d157a9d94c7ac757457b9e4309e9e9000/gf180mcuD
+open_pdks e7a6777d157a9d94c7ac757457b9e4309e9e9000
+nodeinfo commits: {'open_pdks': 'e7a6777d157a9d94c7ac757457b9e4309e9e9000', 'magic': '9fd4ee57386c08346b20389a55e4eb9d32553979'} magic: 8.3.693
+iocells {'gf180mcu_fd_io': '40cdef6d74ec5c9b7d596c147df94c98366afc5b', 'gf180mcu_ocd_io': '6e0e354a78793339a4a004a6d9c08990d0eee3e4'}
+primitive {'gf180mcu_fd_pr': '5e4be8726e2ae8be099c4131f697a353d6457874'}
+stdcells {'gf180mcu_fd_sc_mcu9t5v0': '02b7af3f8d88c0b014d9af3db6a17f02aa983305', 'gf180mcu_fd_sc_mcu7t5v0': '0ef8889a8df0acf959683fbe73013f342a2206a2', 'gf180mcu_osu_sc_gf12t3v3': '8a2f58f283a2eaa725314c9e1b8b7d1d343f23a3', 'gf180mcu_osu_sc_gf9t3v3': '8a2f58f283a2eaa725314c9e1b8b7d1d343f23a3', 'gf180mcu_ocd_sc_rt12t3v3': 'd7a479fa891911ea0bd888eb80935e743681d6aa', 'gf180mcu_as_sc_mcu7t3v3': 'aa30990f0d9f71d2966f27ffd5afd586efcfd05e'}
+== libs.ref ==
+gf180mcu_as_sc_mcu7t3v3 gf180mcu_fd_io gf180mcu_fd_ip_sram gf180mcu_fd_pr gf180mcu_fd_sc_mcu7t5v0 gf180mcu_fd_sc_mcu9t5v0 gf180mcu_ocd_alpha_large gf180mcu_ocd_alpha_small gf180mcu_ocd_io gf180mcu_ocd_ip_sram gf180mcu_osu_sc_gp12t3v3 gf180mcu_osu_sc_gp9t3v3 
+== tool versions ==
+magic: /foss/tools/magic/lib/magic/tcl/magicdnull: error while loading shared libraries: libtcl8.6.so: cannot open shared object file: No such file or directory
+netgen: /foss/tools/netgen/lib/netgen/tcl/tkcon.tcl: 3: exec: /usr/bin/wish: not found
+ngspice: ** ngspice-47 : Circuit level simulation program
+xschem: xschem: error while loading shared libraries: libtcl8.6.so: cannot open shared object file: No such file or directory
+klayout: tools/session-facts.sh: line 22: klayout: command not found
+cace: Version: 2.11.0
+python3: Python 3.13.18
+klayout.db: ok
+gdsfill: absent
+== reminder: allowed network hosts cannot be read from inside the container; they are set in the cloud environment's settings ==

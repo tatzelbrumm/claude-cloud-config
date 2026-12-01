@@ -1,0 +1,6 @@
+gf180mcu_ocd_io__asig_5p0 x1  rects:61 
+  5LM_METAL_RAIL_PAD_60 x1  rects:0 
+    5LM_METAL_RAIL x1  rects:147664 
+    Bondpad_5LM x1  rects:48158 
+  GF_NI_ASIG_5P0_BASE x1  rects:82065 mvndiff:288 mvndiffc:72 mvndiode:28 mvndiodec:8 mvnmoscap:36 polycontact:72 polysilicon:288
+    comp018green_esd_hbm x1  rects:10892 mvndiode:16 mvndiodec:4 mvpdiode:16 mvpdiodec:4

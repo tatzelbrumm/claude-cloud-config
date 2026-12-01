@@ -1,0 +1,219 @@
+TOOLS_OK 5s
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+no oauth token found for github.com
+Version e7a6777d157a9d94c7ac757457b9e4309e9e9000 not found locally, attempting 
+to download…
+[Errno -2] Name or service not known
+PDK_RETRY via GitHub API (fossi-foundation.github.io refused?)
+no oauth token found for github.com
+Version e7a6777d157a9d94c7ac757457b9e4309e9e9000 not found locally, attempting 
+to download…
+Failed to obtain e7a6777d157a9d94c7ac757457b9e4309e9e9000 remotely: <Response 
+[403 Forbidden]>.
+PDK_RETRY via direct release downloads (local manifest)
+no oauth token found for github.com
+Version e7a6777d157a9d94c7ac757457b9e4309e9e9000 not found locally, attempting 
+to download…
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ciel 3.3.0 requires click<8.5,>=8, but you have click 8.5.0 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+PIP_OK 21s
+Downloading common.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_pr.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_io.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_ip_sram.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_sc_mcu7t5v0.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_sc_mcu9t5v0.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_ocd_io.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_ocd_alpha_large.tar.zst… ━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_ocd_alpha_small.tar.zst… ━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_ocd_ip_sram.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_as_sc_mcu7t3v3.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_osu_sc_gp9t3v3.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_osu_sc_gp12t3v3.tar.zst… ━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Version e7a6777d157a9d94c7ac757457b9e4309e9e9000 enabled for the gf180mcu PDK.
+PDK_OK 73s
+W: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble/InRelease  503  Service Unavailable [IP: 91.189.92.22 80]
+W: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-updates/InRelease  504  Gateway Timeout [IP: 91.189.92.22 80]
+W: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-backports/InRelease  503  Service Unavailable [IP: 91.189.92.22 80]
+W: Failed to fetch http://security.ubuntu.com/ubuntu/dists/noble-security/InRelease  504  Gateway Timeout [IP: 91.189.91.82 80]
+W: Some index files failed to download. They have been ignored, or old ones used instead.
+E: Unable to locate package tcl
+E: Unable to locate package tk
+E: Unable to locate package tcl8.6
+E: Couldn't find any package by glob 'tcl8.6'
+E: Couldn't find any package by regex 'tcl8.6'
+E: Unable to locate package tk8.6
+E: Couldn't find any package by glob 'tk8.6'
+E: Couldn't find any package by regex 'tk8.6'
+E: Unable to locate package libtcl8.6
+E: Couldn't find any package by glob 'libtcl8.6'
+E: Couldn't find any package by regex 'libtcl8.6'
+E: Unable to locate package libtk8.6
+E: Couldn't find any package by glob 'libtk8.6'
+E: Couldn't find any package by regex 'libtk8.6'
+E: Unable to locate package libopengl0
+E: Unable to locate package libglu1-mesa
+E: Package 'python3-tk' has no installation candidate
+E: Unable to locate package csh
+E: Unable to locate package tcl-dev
+E: Unable to locate package tk-dev
+E: Unable to locate package libglu1-mesa-dev
+SRC_APT_FAILED
+MAGIC_FAILED build (8.3.685 kept; logs /tmp/magic-*.log)
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+--- archiving libgrouter.a
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+--- archiving libirouter.a
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+--- archiving libmzrouter.a
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+--- archiving librouter.a
+--- archiving libgcr.a
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+--- compiling magic/magicTop.o
+--- compiling net2ir/net2ir.o
+--- linking libmagic.o
+--- building main magic
+--- linking libnet2ir.o
+--- building main net2ir
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+NETGEN_FAILED build (1.5.324 kept; logs /tmp/netgen-*.log)
+verilog.c:2521:29: note: 'snprintf' output between 4 and 269 bytes into a destination of size 256
+ 2521 |                             snprintf(nodename, MAX_STR_LEN, "%s[%d]", noderoot, i);
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+verilog.c:2529:67: warning: '%d' directive output may be truncated writing between 1 and 11 bytes into a region of size between 0 and 255 [-Wformat-truncation=]
+ 2529 |                             snprintf(assignname, MAX_STR_LEN, "%s[%d]", assignroot, j);
+      |                                                                   ^~
+verilog.c:2529:63: note: using the range [-2147483648, 2147483647] for directive argument
+ 2529 |                             snprintf(assignname, MAX_STR_LEN, "%s[%d]", assignroot, j);
+      |                                                               ^~~~~~~~
+verilog.c:2529:29: note: 'snprintf' output between 4 and 269 bytes into a destination of size 256
+ 2529 |                             snprintf(assignname, MAX_STR_LEN, "%s[%d]", assignroot, j);
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--- compiling base/xilinx.o
+--- compiling base/xillib.o
+--- compiling base/elaborate.o
+--- linking libbase.o
+--- making main programs
+--- compiling netgen/netgen_main.o
+--- linking libnetgen.o
+--- building main netgen
+YOSYS_OK 191s
+YOSYS_VERSION Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+PDK_LIBS gf180mcuD: gf180mcu_as_sc_mcu7t3v3 gf180mcu_fd_io gf180mcu_fd_ip_sram gf180mcu_fd_pr gf180mcu_fd_sc_mcu7t5v0 gf180mcu_fd_sc_mcu9t5v0 gf180mcu_ocd_alpha_large gf180mcu_ocd_alpha_small gf180mcu_ocd_io gf180mcu_ocd_ip_sram gf180mcu_osu_sc_gp12t3v3 gf180mcu_osu_sc_gp9t3v3 
+PDK_TECH gf180mcuD: 1.0.588-128-ge7a6777
+PDK_DANGLING_LINKS gf180mcuD 0 (expected 0)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Traceback (most recent call last):
+  File "/usr/local/bin/cace", line 5, in <module>
+    from cace.cace_cli import cli
+  File "/usr/local/lib/python3.12/dist-packages/cace/cace_cli.py", line 34, in <module>
+    from .parameter import ParameterManager
+  File "/usr/local/lib/python3.12/dist-packages/cace/parameter/__init__.py", line 15, in <module>
+    from .parameter_manager import ParameterManager
+  File "/usr/local/lib/python3.12/dist-packages/cace/parameter/parameter_manager.py", line 30, in <module>
+    from ..common.cace_write import (
+  File "/usr/local/lib/python3.12/dist-packages/cace/common/cace_write.py", line 31, in <module>
+    from ..parameter.parameter import ResultType
+  File "/usr/local/lib/python3.12/dist-packages/cace/parameter/parameter.py", line 45, in <module>
+    from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
+  File "/usr/local/lib/python3.12/dist-packages/matplotlib/backends/backend_tkagg.py", line 1, in <module>
+    from . import _backend_tk
+  File "/usr/local/lib/python3.12/dist-packages/matplotlib/backends/_backend_tk.py", line 9, in <module>
+    import tkinter as tk
+ModuleNotFoundError: No module named 'tkinter'
+SETUP_DONE gf180mcuD 217s
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+PIP_OK 1s
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Version e7a6777d157a9d94c7ac757457b9e4309e9e9000 not found locally, attempting 
+to download…
+[Errno -2] Name or service not known
+PDK_RETRY via GitHub API (fossi-foundation.github.io refused?)
+Version e7a6777d157a9d94c7ac757457b9e4309e9e9000 not found locally, attempting 
+to download…
+Failed to obtain e7a6777d157a9d94c7ac757457b9e4309e9e9000 remotely: <Response 
+[403 Forbidden]>.
+PDK_RETRY via direct release downloads (local manifest)
+TOOLS_OK 6s
+Version e7a6777d157a9d94c7ac757457b9e4309e9e9000 not found locally, attempting 
+to download…
+Downloading common.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_pr.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_io.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_ip_sram.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_sc_mcu7t5v0.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_fd_sc_mcu9t5v0.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_ocd_io.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_ocd_alpha_large.tar.zst… ━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_ocd_alpha_small.tar.zst… ━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_ocd_ip_sram.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_as_sc_mcu7t3v3.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_osu_sc_gp9t3v3.tar.zst… ━━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Downloading gf180mcu_osu_sc_gp12t3v3.tar.zst… ━━━━━━━━━━━━━━━━━━━━━ 100% 0:00:00
+Version e7a6777d157a9d94c7ac757457b9e4309e9e9000 enabled for the gf180mcu PDK.
+PDK_OK 65s
+W: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble/InRelease  503  Service Unavailable [IP: 91.189.92.23 80]
+W: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-updates/InRelease  504  Gateway Timeout [IP: 91.189.92.23 80]
+W: Failed to fetch http://archive.ubuntu.com/ubuntu/dists/noble-backports/InRelease  504  Gateway Timeout [IP: 91.189.92.23 80]
+W: Failed to fetch http://security.ubuntu.com/ubuntu/dists/noble-security/InRelease  504  Gateway Timeout [IP: 91.189.91.83 80]
+W: Some index files failed to download. They have been ignored, or old ones used instead.
+E: Unable to locate package tcl
+E: Unable to locate package tk
+E: Unable to locate package tcl8.6
+E: Couldn't find any package by glob 'tcl8.6'
+E: Couldn't find any package by regex 'tcl8.6'
+E: Unable to locate package tk8.6
+E: Couldn't find any package by glob 'tk8.6'
+E: Couldn't find any package by regex 'tk8.6'
+E: Unable to locate package libtcl8.6
+E: Couldn't find any package by glob 'libtcl8.6'
+E: Couldn't find any package by regex 'libtcl8.6'
+E: Unable to locate package libtk8.6
+E: Couldn't find any package by glob 'libtk8.6'
+E: Couldn't find any package by regex 'libtk8.6'
+E: Unable to locate package libopengl0
+E: Unable to locate package libglu1-mesa
+E: Package 'python3-tk' has no installation candidate
+E: Unable to locate package csh
+E: Unable to locate package tcl-dev
+E: Unable to locate package tk-dev
+E: Unable to locate package libglu1-mesa-dev
+SRC_APT_FAILED
+fatal: destination path '/tmp/magic-src' already exists and is not an empty directory.
+MAGIC_FAILED fetch (8.3.685 kept)
+fatal: destination path '/tmp/netgen-src' already exists and is not an empty directory.
+NETGEN_FAILED fetch (1.5.324 kept)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+DOCOPT_OK 166s
+YOSYS_OK 166s
+YOSYS_VERSION Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+PDK_LIBS gf180mcuD: gf180mcu_as_sc_mcu7t3v3 gf180mcu_fd_io gf180mcu_fd_ip_sram gf180mcu_fd_pr gf180mcu_fd_sc_mcu7t5v0 gf180mcu_fd_sc_mcu9t5v0 gf180mcu_ocd_alpha_large gf180mcu_ocd_alpha_small gf180mcu_ocd_io gf180mcu_ocd_ip_sram gf180mcu_osu_sc_gp12t3v3 gf180mcu_osu_sc_gp9t3v3 
+PDK_TECH gf180mcuD: 1.0.588-128-ge7a6777
+PDK_DANGLING_LINKS gf180mcuD 0 (expected 0)
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Traceback (most recent call last):
+  File "/usr/local/bin/cace", line 5, in <module>
+    from cace.cace_cli import cli
+  File "/usr/local/lib/python3.12/dist-packages/cace/cace_cli.py", line 34, in <module>
+    from .parameter import ParameterManager
+  File "/usr/local/lib/python3.12/dist-packages/cace/parameter/__init__.py", line 15, in <module>
+    from .parameter_manager import ParameterManager
+  File "/usr/local/lib/python3.12/dist-packages/cace/parameter/parameter_manager.py", line 30, in <module>
+    from ..common.cace_write import (
+  File "/usr/local/lib/python3.12/dist-packages/cace/common/cace_write.py", line 31, in <module>
+    from ..parameter.parameter import ResultType
+  File "/usr/local/lib/python3.12/dist-packages/cace/parameter/parameter.py", line 45, in <module>
+    from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
+  File "/usr/local/lib/python3.12/dist-packages/matplotlib/backends/backend_tkagg.py", line 1, in <module>
+    from . import _backend_tk
+  File "/usr/local/lib/python3.12/dist-packages/matplotlib/backends/_backend_tk.py", line 9, in <module>
+    import tkinter as tk
+ModuleNotFoundError: No module named 'tkinter'
+SETUP_DONE gf180mcuD 177s
