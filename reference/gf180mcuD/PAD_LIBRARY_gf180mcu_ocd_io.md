@@ -26,3 +26,15 @@ section, marked unchecked.
   input resistors (about 110 ohm), supply clamps (W = 4 mm), rail passing of break/fill cells, datasheet ratings
   (2 kV HBM, 200 V MM, 500 V CDM, labelled "Target").
 - Origin as Tim Edwards' rework of the foundry library `gf180mcu_fd_io`.
+
+## Newer upstream, not installed (added 2026-12-02)
+The library repository `github.com/RTimothyEdwards/gf180mcu_ocd_io` has a commit newer than the installed one:
+`8cdf780` (2026-12-02, on top of `6e0e354`). Its message: four analog pad variants added, "all cells have been
+extracted and validated", GDS of the original cells updated for modified timestamps. Read from a fresh clone's file
+list and `netlist/schematic/*.spice` subckt lines (the layout was not read):
+- `gf180mcu_ocd_io__asig_noesd` (pins `ASIG DVDD DVSS VDD VSS`: metal straight to the pad, no ESD devices per the commit message),
+- `gf180mcu_ocd_io__asig_3p3` and `..._asig_3p3_minesd` (pin `ASIG3V3`; 3.3 V analog pad, diodes to the 3.3 V supply and ground),
+- `gf180mcu_ocd_io__asig_5p0_minesd` (pin `ASIG5V`; minimum-ESD version of `asig_5p0`).
+They are **not in the PDK this environment installs**: open_pdks `e7a6777` pins `6e0e354`, and as of this check no ciel release
+exists for open_pdks HEAD `c0b74da` (404 for `gf180mcu-c0b74da.../gf180mcu_ocd_io.tar.zst`), nor does open_pdks pin `8cdf780`.
+The device contents of the new cells were not read.
