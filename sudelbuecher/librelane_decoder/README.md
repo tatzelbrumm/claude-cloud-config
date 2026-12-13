@@ -66,3 +66,10 @@ this repository's `sudel_buecher` branch reachable by `git`.
 - Whether the flow's tap insertion respects the LU.7 limit noted in `logic_gf180mcuD.md` (L4) of the design repository: check the flow's DRC report and run the project's `lu_check`.
 - Pin positions: the flow places pins itself. The slot needs them on the level-shifter side; that needs an `IO_PIN_ORDER_CFG` file later.
 - Supply names: the flow uses `VDD`/`VSS`; the design uses `vdd_3v3`/`vss`. Rename at integration.
+
+## Pin order and latch-up check (added 2026-12-13)
+- `pin_order.cfg`, used by `config_trial4_pins.json` (= `config_trial3_u70.json` plus `IO_PIN_ORDER_CFG`): **assumption, not from the
+  design:** inputs `enable`, `dig_in[*]` on the west side; the 35 single-bit outputs (the inputs of the level-shifter rows,
+  `en_s2d`, `en_d2s`) on the east side; `dig_out[*]` on the north side. Change the side lists if the slot floorplan differs.
+- `lu_check.py`: unchanged copy of `scripts/l2_slot/lu_check.py` of the design repository (branch `claude/l1-logic-macros`, last
+  change in commit `879f50d`). Run it on a flow's GDS: `python3 -I lu_check.py --per-well runs/<RUN>/final/gds/s16_sm_decoder_3v3.gds`.
