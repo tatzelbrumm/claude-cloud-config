@@ -84,3 +84,8 @@ run 1 (all 11 regions, 1.2 to 2.3 %) and run 3 (7 of 9, 2.3 to 2.8 %). Run 3's t
 Trial 5 (`config_trial5_taps.json`, tap distance 10 um, 70 % utilisation) stopped in `OpenROAD.RepairDesignPostGPL`:
 `DPL-0033` detailed placement check failed, 12 cells could not be legalised (`DPL-0701`). Reading (inference, only the log tail was seen):
 the extra taps leave no free area in a core sized before taps. `config_trial6_taps.json`: same, with `FP_CORE_UTIL` 60 and `PL_TARGET_DENSITY_PCT` 68.
+
+## Trial 6 result and trial 7 (2026-12-13)
+Trial 6 (tap distance 10 um, 60 % utilisation) failed the same way as trial 5: `DPL-0033`, 12 cells not legalised (`DPL-0701`). The core was
+larger and the count unchanged, so the space explanation given for trial 5 is withdrawn; suspicion (unchecked): the 12 tie cells inserted by
+`repair_design`. `config_trial7_taps.json`: tap distance 14 um, 70 % utilisation, 78 % density.
