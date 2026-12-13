@@ -89,3 +89,8 @@ the extra taps leave no free area in a core sized before taps. `config_trial6_ta
 Trial 6 (tap distance 10 um, 60 % utilisation) failed the same way as trial 5: `DPL-0033`, 12 cells not legalised (`DPL-0701`). The core was
 larger and the count unchanged, so the space explanation given for trial 5 is withdrawn; suspicion (unchecked): the 12 tie cells inserted by
 `repair_design`. `config_trial7_taps.json`: tap distance 14 um, 70 % utilisation, 78 % density.
+
+## Trial 7 result and trial 8 (2026-12-13)
+Trial 7 (tap distance 14 um, 70 %, with `pin_order.cfg`) passed placement and stopped at global routing: `GRT-0116` congestion
+(log hint `GRT-0704`: reduce the layer adjustment from 30 % to 0). Trials 5 to 7 changed the pin order and the tap distance together, so the
+cause is not separated. `config_trial8_taps_only.json` = `config_trial3_u70.json` plus `FP_TAPCELL_DIST` 14 (no pin order); `config_trial4_pins.json` = pin order only.
