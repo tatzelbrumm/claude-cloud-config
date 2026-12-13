@@ -1,0 +1,10 @@
+{
+    "DESIGN_NAME": "s16_sm_decoder_3v3",
+    "VERILOG_FILES": "dir::s16_sm_decoder_3v3.v",
+    "CLOCK_PORT": null,
+    "FP_CORE_UTIL": 80,
+    "PL_TARGET_DENSITY_PCT": 85,
+    "RT_MAX_LAYER": "Metal3",
+    "DESIGN_REPAIR_BUFFER_INPUT_PORTS": false,
+    "DESIGN_REPAIR_BUFFER_OUTPUT_PORTS": false
+}
