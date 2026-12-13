@@ -73,3 +73,9 @@ this repository's `sudel_buecher` branch reachable by `git`.
   `en_s2d`, `en_d2s`) on the east side; `dig_out[*]` on the north side. Change the side lists if the slot floorplan differs.
 - `lu_check.py`: unchanged copy of `scripts/l2_slot/lu_check.py` of the design repository (branch `claude/l1-logic-macros`, last
   change in commit `879f50d`). Run it on a flow's GDS: `python3 -I lu_check.py --per-well runs/<RUN>/final/gds/s16_sm_decoder_3v3.gds`.
+
+## Latch-up result of runs 1 and 3, and trial 5 (2026-12-13)
+`lu_check.py --per-well` (owner's output): LU.3 / LU.4 pass in both runs (9.2 to 9.7 um, limit 15). LU.7 guideline (> 3 %) missed in
+run 1 (all 11 regions, 1.2 to 2.3 %) and run 3 (7 of 9, 2.3 to 2.8 %). Run 3's tap distance was 20 um (`tapcell -distance 20.0` in its log).
+`config_trial5_taps.json` = `config_trial4_pins.json` plus `FP_TAPCELL_DIST` 10 (variable exists in LibreLane 3.0.17,
+`scripts/openroad/tapcell.tcl`): more taps to lift LU.7, at some area cost. Not run yet.
