@@ -5,7 +5,7 @@ SPDX-License-Identifier: Apache-2.0
 # CLAUDE.md — claude-cloud-config
 
 Prebuilt IIC-OSIC-TOOLS 2026.10 toolchain and Setup scripts for Claude Code cloud environments, one PDK per
-environment (ihp-sg13cmos5l, sky130A, gf180mcuD). See `README.md`. Edit `parts/`, then run `./make-setup.sh all` and
+environment (ihp-sg13cmos5l, ihp-sg13g2, sky130A, gf180mcuD). See `README.md`. Edit `parts/`, then run `./make-setup.sh all` and
 commit the parts and the generated scripts together; never edit a generated `setup-*.sh` by hand.
 
 ## Where the record lives
